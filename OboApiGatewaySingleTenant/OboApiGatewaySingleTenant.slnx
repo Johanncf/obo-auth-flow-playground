@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OboApiGatewaySingleTenant.Api/OboApiGatewaySingleTenant.Api.csproj" />
+  </Folder>
+</Solution>
